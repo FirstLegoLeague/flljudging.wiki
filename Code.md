@@ -1,4 +1,3 @@
-# Code
 Here you can find the information of the code structure of this project.
 
 #### Dependencies
