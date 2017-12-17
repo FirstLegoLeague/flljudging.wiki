@@ -2,9 +2,9 @@ Below an overview of the modules of this application. For each part the descript
 
 ***
 ## Core
-The core of the application that keeps the modules together.
+The core of the application that keeps the modules together. Contains the general files and the *app.\** files.
 
-### Rubrics/judging
+### Judging
 This is the most important part of the whole judging application. Here the judging panels can fill in the rubric-forms during the judging rounds.
 
 ### Ranking (per panel)
