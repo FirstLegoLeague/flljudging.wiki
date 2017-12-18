@@ -1,8 +1,11 @@
-Below an overview of the modules of this application. For each part the description document can provide further explenations.
+Below an overview of the modules of this application. For each part the description document can provide further explanations. Each module has a separate folder in the *src/app/* directory.
 
 ***
 ## Core
 The core of the application that keeps the modules together. Contains the general files and the *app.\** files.
+
+### Base
+Contains general parts of the application, such as the navbar and global data.
 
 ### Judging
 This is the most important part of the whole judging application. Here the judging panels can fill in the rubric-forms during the judging rounds.
