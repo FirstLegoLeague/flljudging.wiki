@@ -10,3 +10,5 @@ Each part consists of controllers (_*.__ctrl__.js_) and html-templates (_*.__vie
 ***
 # File structure
 Each file should start with a comment containing the function of the file. Furthermore each function and declaration should have an description.
+### TODO-comments
+If a __*TODO*__ comment is added then also an issue should be linked by using #<issue_number>. If no issue for that todo yet exists, then add that issue.
