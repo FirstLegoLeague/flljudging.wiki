@@ -4,7 +4,7 @@ Here you can find more information about the project, manuals and background inf
 ***
 This wiki consists of a few parts:
 - Code
-  - [Modules](../Modules)
+  - [Modules](https://github.com/FirstLegoLeague/flljudging/wiki/Modules)
   - Changelog
 - Documentation
   - Requirements
